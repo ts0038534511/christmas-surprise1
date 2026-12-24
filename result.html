@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#122b23">
+<title>恭喜中獎｜高雄瓶安喜樂工作室</title>
+<link rel="icon" href="bottle-peace-joy-logo-transparent.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#122b23;color:#f5efdf;font-family:system-ui,"Noto Sans TC",sans-serif;background-image:radial-gradient(#e6c98630 1px,transparent 1px);background-size:30px 30px}main{max-width:640px;margin:auto;padding:24px 16px 48px}.brand{display:flex;align-items:center;gap:12px;border-bottom:1px solid #ffffff30;padding-bottom:16px;color:#e6c986;font-weight:700;font-size:14px}.brand img{width:62px;height:50px;object-fit:contain}.card{margin-top:26px;padding:clamp(18px,5vw,36px);background:#f5efdf;color:#25352d;border-radius:20px;text-align:center;box-shadow:0 18px 50px #0003}.celebrate{font-size:30px;letter-spacing:5px}.eyebrow{font-size:10px;letter-spacing:2px;color:#876938;font-weight:700;margin:8px 0}h1{color:#a8483f;font-size:clamp(26px,6vw,38px);margin:10px 0 3px}.subtitle{color:#a8483f;font-size:19px;font-weight:800;margin:0 0 18px}.photo{display:block;width:100%;max-height:340px;object-fit:contain;border-radius:12px;background:#e9e0cb;margin:14px 0}.prize{background:#e9e0cb;border-radius:14px;padding:16px;margin:16px 0}.silhouette{width:100px;height:88px;object-fit:contain;filter:blur(5px);opacity:.85;display:block;margin:8px auto}.prize strong{display:block;color:#a8483f;font-size:22px}.note{font-size:14px;line-height:1.85;color:#59645b;text-align:left}.action{display:block;background:#122b23;color:#fff;text-decoration:none;border-radius:10px;padding:15px;font-weight:700;margin-top:20px}.back{display:inline-block;color:#e6c986;margin-top:20px;font-size:13px}[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<header class="brand"><img src="bottle-peace-joy-logo-transparent.png" alt=""><span>高雄瓶安喜樂工作室</span></header>
+<section class="card" aria-labelledby="title">
+<div class="celebrate" aria-hidden="true">🎁 ✨ 🎄</div>
+<div class="eyebrow">YOUR CHRISTMAS SURPRISE</div>
+<h1 id="title">恭喜中獎！</h1><p class="subtitle">您抽中了二獎！</p>
+<img id="winnerPhoto" class="photo" alt="你選擇的聖誕合照" hidden>
+<div class="prize"><span>恭喜抽中二獎！</span><img class="silhouette" src="shrimp-labubu-silhouette.png" alt="經典IP玩偶剪影"><strong>經典IP玩偶</strong></div>
+<p class="note">感謝參加高雄瓶安喜樂工作室聖誕活動。每人限一次參加機會，請留下真實姓名以利聯繫。活動相關事宜由主辦單位保有最終解釋權。</p>
+<a class="action" id="done" href="https://lin.ee/OCv6clu">傳送得獎訊息給主辦單位　→</a>
+</section><a class="back" href="index.html">← 返回活動首頁</a>
+</main>
+<script>
+try{const photo=sessionStorage.getItem('christmasWinnerPhoto');if(photo){const image=document.getElementById('winnerPhoto');image.src=photo;image.hidden=false}}catch(e){}
+document.getElementById('done').addEventListener('click',()=>{try{sessionStorage.removeItem('christmasWinnerPhoto')}catch(e){}});
+</script></body></html>
+
